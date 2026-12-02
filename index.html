@@ -1,68 +1,42 @@
 <!doctype html>
 <html lang="en">
     <head>
-        <script type="text/javascript">
-            var host = "rahullakhanpal.in";
-            if (
-                host == window.location.host &&
-                window.location.protocol != "https:"
-            )
-                window.location.protocol = "https";
+        <script>
+            if (location.host === "rahullakhanpal.in" && location.protocol !== "https:") location.protocol = "https:";
         </script>
-        <script
-            async
-            src="https://www.googletagmanager.com/gtag/js?id=UA-112102279-1"
-        ></script>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-112102279-1"></script>
         <script>
             window.dataLayer = window.dataLayer || [];
-
-            function gtag() {
-                dataLayer.push(arguments);
-            }
+            function gtag() { dataLayer.push(arguments); }
             gtag("js", new Date());
             gtag("config", "UA-112102279-1");
         </script>
         <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <meta name="color-scheme" content="dark" />
+        <meta name="theme-color" content="#000000" />
         <title>Rahul Lakhanpal</title>
-        <link rel="icon" type="image/x-icon" href="images/favicon.ico" />
-        <link rel="stylesheet" href="style.css" />
-        <link
-            href="https://fonts.googleapis.com/css?family=Julius+Sans+One"
-            rel="stylesheet"
-        />
-        <link
-            rel="stylesheet"
-            href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
-            integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf"
-            crossorigin="anonymous"
-        />
+        <meta name="description" content="Rahul Lakhanpal. Independent software consultant and technology mentor. Founder of Deskmonte." />
         <link rel="canonical" href="https://rahullakhanpal.in" />
+        <link rel="icon" type="image/x-icon" href="images/favicon.ico" />
+        <link rel="apple-touch-icon" href="images/profile.jpeg" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="style.css" />
     </head>
 
     <body>
-        <div class="bg"></div>
-        <div class="bg2"></div>
-
-        <div class="container">
-            <div>
-                <img src="./images/profile.jpeg" id="profile" />
-                <h1>Rahul Lakhanpal</h1>
-                <p>
-                    Independent Software Consultant &<br />
-                    Technology Mentor
-                </p>
-                <div>
-                    <a href="https://github.com/rahulkp220" target="_blank"
-                        ><i class="fab fa-github fa-x" aria-hidden="true"></i
-                    ></a>
-                    <!--                 <a href="https://www.linkedin.com/in/" target="_blank"><i class="fab fa-linkedin fa-x" aria-hidden="true" ></i></a> -->
-                    <a href="https://twitter.com/rahulkp220" target="_blank"
-                        ><i class="fab fa-twitter fa-x" aria-hidden="true"></i
-                    ></a>
-                </div>
-            </div>
-        </div>
+        <main>
+            <img src="images/profile.jpeg" alt="Rahul Lakhanpal" width="64" height="64" />
+            <h1>Rahul Lakhanpal</h1>
+            <p>Independent software consultant<br />and technology mentor.</p>
+            <p class="ventures"><a href="https://deskmonte.com" target="_blank" rel="noopener">deskmonte</a> <a href="https://prlabs.si" target="_blank" rel="noopener">prlabs.si</a></p>
+            <nav>
+                <a href="https://github.com/rahulkp220" target="_blank" rel="noopener">github</a>
+                <a href="https://www.linkedin.com/in/rahulkp220" target="_blank" rel="noopener">linkedin</a>
+                <a href="https://x.com/rahulkp220" target="_blank" rel="noopener">x</a>
+            </nav>
+        </main>
     </body>
 </html>
